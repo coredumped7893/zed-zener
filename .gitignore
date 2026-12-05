@@ -1,0 +1,7 @@
+target
+*.wasm
+grammars
+extensions
+.pcb/
+docs/
+ZENER_EXTENSION_BRIEF.md

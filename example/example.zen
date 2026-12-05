@@ -1,0 +1,24 @@
+"""Smoke-test board for the Zener Zed extension."""
+
+load("@stdlib/units.zen", "Voltage")
+load("@stdlib/interfaces.zen", "Spi")
+
+vcc = io("VCC", Power)
+gnd = io("GND", Ground)
+
+v_in = Voltage("3.3V")
+
+
+def pull_up(name, net):
+    """Return a named net. The `net` argument is unused in this smoke test."""
+    return Net(name)
+
+
+sda = pull_up("SDA", vcc)
+check(v_in != None, "input voltage must be set")
+spi = Spi("SPI")
+
+
+def resistor(name, p1, p2):
+    """Not called: shows Component highlighting without needing a footprint."""
+    return Component(name=name, pins={"1": p1, "2": p2})
