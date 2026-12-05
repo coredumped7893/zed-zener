@@ -4,6 +4,7 @@ description = "Zener (.zen) PCB language support"
 version = "0.1.0"
 schema_version = 1
 authors = ["Maciek Malik"]
+repository = "https://github.com/coredumped7893/zed-zener"
 snippets = "snippets/zener.json"
 
 [language_servers.zener]
