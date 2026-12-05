@@ -1,0 +1,172 @@
+{
+  "io": {
+    "prefix": "io",
+    "body": "io($0)",
+    "description": "Zener builtin"
+  },
+  "input": {
+    "prefix": "input",
+    "body": "input($0)",
+    "description": "Zener builtin"
+  },
+  "output": {
+    "prefix": "output",
+    "body": "output($0)",
+    "description": "Zener builtin"
+  },
+  "Net": {
+    "prefix": "Net",
+    "body": "Net($0)",
+    "description": "Zener builtin"
+  },
+  "Power": {
+    "prefix": "Power",
+    "body": "Power($0)",
+    "description": "Zener builtin"
+  },
+  "Ground": {
+    "prefix": "Ground",
+    "body": "Ground($0)",
+    "description": "Zener builtin"
+  },
+  "NotConnected": {
+    "prefix": "NotConnected",
+    "body": "NotConnected($0)",
+    "description": "Zener builtin"
+  },
+  "Board": {
+    "prefix": "Board",
+    "body": "Board($0)",
+    "description": "Zener builtin"
+  },
+  "Project": {
+    "prefix": "Project",
+    "body": "Project($0)",
+    "description": "Zener builtin"
+  },
+  "Layout": {
+    "prefix": "Layout",
+    "body": "Layout($0)",
+    "description": "Zener builtin"
+  },
+  "Part": {
+    "prefix": "Part",
+    "body": "Part($0)",
+    "description": "Zener builtin"
+  },
+  "Module": {
+    "prefix": "Module",
+    "body": "Module($0)",
+    "description": "Zener builtin"
+  },
+  "Component": {
+    "prefix": "Component",
+    "body": "Component($0)",
+    "description": "Zener builtin"
+  },
+  "Symbol": {
+    "prefix": "Symbol",
+    "body": "Symbol($0)",
+    "description": "Zener builtin"
+  },
+  "config": {
+    "prefix": "config",
+    "body": "config($0)",
+    "description": "Zener builtin"
+  },
+  "interface": {
+    "prefix": "interface",
+    "body": "interface($0)",
+    "description": "Zener builtin"
+  },
+  "field": {
+    "prefix": "field",
+    "body": "field($0)",
+    "description": "Zener builtin"
+  },
+  "Simulation": {
+    "prefix": "Simulation",
+    "body": "Simulation($0)",
+    "description": "Zener builtin"
+  },
+  "File": {
+    "prefix": "File",
+    "body": "File($0)",
+    "description": "Zener builtin"
+  },
+  "Path": {
+    "prefix": "Path",
+    "body": "Path($0)",
+    "description": "Zener builtin"
+  },
+  "check": {
+    "prefix": "check",
+    "body": "check($0)",
+    "description": "Zener builtin"
+  },
+  "error": {
+    "prefix": "error",
+    "body": "error($0)",
+    "description": "Zener builtin"
+  },
+  "warn": {
+    "prefix": "warn",
+    "body": "warn($0)",
+    "description": "Zener builtin"
+  },
+  "Voltage": {
+    "prefix": "Voltage",
+    "body": "Voltage($0)",
+    "description": "Zener physical type"
+  },
+  "Current": {
+    "prefix": "Current",
+    "body": "Current($0)",
+    "description": "Zener physical type"
+  },
+  "Time": {
+    "prefix": "Time",
+    "body": "Time($0)",
+    "description": "Zener physical type"
+  },
+  "Resistance": {
+    "prefix": "Resistance",
+    "body": "Resistance($0)",
+    "description": "Zener physical type"
+  },
+  "Capacitance": {
+    "prefix": "Capacitance",
+    "body": "Capacitance($0)",
+    "description": "Zener physical type"
+  },
+  "Inductance": {
+    "prefix": "Inductance",
+    "body": "Inductance($0)",
+    "description": "Zener physical type"
+  },
+  "Impedance": {
+    "prefix": "Impedance",
+    "body": "Impedance($0)",
+    "description": "Zener physical type"
+  },
+  "Frequency": {
+    "prefix": "Frequency",
+    "body": "Frequency($0)",
+    "description": "Zener physical type"
+  },
+  "Mass": {
+    "prefix": "Mass",
+    "body": "Mass($0)",
+    "description": "Zener physical type"
+  },
+  "Length": {
+    "prefix": "Length",
+    "body": "Length($0)",
+    "description": "Zener physical type"
+  },
+  "Temperature": {
+    "prefix": "Temperature",
+    "body": "Temperature($0)",
+    "description": "Zener physical type"
+  }
+}

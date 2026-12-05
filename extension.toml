@@ -4,6 +4,7 @@ description = "Zener (.zen) PCB language support"
 version = "0.1.0"
 schema_version = 1
 authors = ["Maciek Malik"]
+snippets = "snippets/zener.json"
 
 [language_servers.zener]
 name = "Zener (pcb lsp)"
