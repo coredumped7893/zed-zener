@@ -22,19 +22,31 @@ flowchart LR
 
 ## Requirements
 
-You need the `pcb` CLI on your `PATH`. Install it with:
+The language server comes from the `pcb` CLI. The extension does not download it, so install it yourself with the script from the `pcb` repository:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/diodeinc/pcb/main/install.sh | bash
 ```
 
-The extension is not in the Zed extension registry yet, so you install it from source. That needs Rust with the `wasm32-wasip2` target:
+Then make sure your shell can find it:
+
+```sh
+command -v pcb
+```
+
+The extension looks for `pcb` on the `PATH` that Zed sees. If the binary lives somewhere else, set `lsp.zener.binary.path` (see [Configuration](#configuration)).
+
+Without `pcb`, Zed still gives you highlighting, the outline, indentation and snippets, but no diagnostics, completion or hover. The Zed log (`zed: open log`) then says that `pcb` was not found in `PATH`.
+
+## Installation
+
+In Zed, run `zed: extensions` from the command palette, search for "Zener" and click Install.
+
+To build from source instead, you need Rust installed through `rustup`, with the `wasm32-wasip2` target:
 
 ```sh
 rustup target add wasm32-wasip2
 ```
-
-## Installation
 
 1. Clone this repository.
 2. In Zed, run `zed: extensions` from the command palette.
